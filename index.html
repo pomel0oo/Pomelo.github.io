@@ -1,12 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的个人网站</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta name="description" content="Pomelo · 西安电子科技大学 · 研究兴趣：计算机视觉、多模态大模型。">
+  <link rel="icon" href="assets/avatar.jpg" type="image/jpeg">
+  <title>Pomelo · 个人主页</title>
+  <style>
+    :root{color-scheme:light;--paper:#f6f5ef;--ink:#253d37;--muted:#6b756d;--line:#dce0d5;--accent:#40765a}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    a:focus-visible{outline:3px solid var(--accent);outline-offset:6px}
+    .page{max-width:1080px;margin:auto;padding:0 52px}
+    header{display:flex;align-items:center;justify-content:space-between;height:112px;border-bottom:1px solid var(--line)}
+    .wordmark{font-family:Georgia,serif;font-size:28px;font-weight:bold;letter-spacing:-1px}
+    .wordmark span{color:#c89a52}
+    .github{display:inline-flex;align-items:center;gap:9px;font-size:13px;color:var(--muted);padding:10px 0}
+    .github:hover{color:var(--ink)}
+    svg{width:17px;height:17px;fill:currentColor}
+    main{padding:83px 0 67px}
+    .hero{display:grid;grid-template-columns:1fr 320px;align-items:center;gap:65px}
+    .eyebrow{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:var(--accent);margin:0 0 27px}
+    .dot{width:7px;height:7px;border-radius:50%;background:#94ad77}
+    h1{font-size:clamp(40px,5vw,60px);letter-spacing:-2px;line-height:1.2;font-weight:600;margin:0 0 12px}
+    .english{font-family:Georgia,"Times New Roman",serif;font-size:29px;font-style:italic;color:var(--muted);margin:0 0 32px}
+    .bio{display:flex;flex-wrap:wrap;align-items:center;gap:12px;color:var(--muted);font-size:14px;line-height:1.8}
+    .divider{height:14px;width:1px;background:#c9cfc1}
+    .handle{font-size:12px;color:#899187;letter-spacing:.6px;margin-top:10px}
+    .portrait{position:relative;padding:13px;background:white;border:1px solid #e6e6dc;border-radius:22px;box-shadow:0 16px 45px #253d3709;transform:rotate(3deg)}
+    .portrait img{display:block;width:100%;height:auto;border-radius:13px;aspect-ratio:1;object-fit:contain}
+    .portrait-label{display:block;text-align:center;padding:8px 0 3px;color:#8e948b;font:italic 13px Georgia,serif;letter-spacing:.5px}
+    .interests{margin-top:82px}
+    .section-title{display:flex;align-items:center;gap:14px;margin:0 0 20px;color:var(--muted);font-size:11px;letter-spacing:2px;font-weight:500}
+    .section-title:after{content:"";height:1px;flex:1;background:var(--line)}
+    .cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .card{display:flex;gap:17px;align-items:center;padding:25px 26px;border:1px solid var(--line);border-radius:13px;background:#ffffff58}
+    .number{font:italic 23px Georgia,serif;color:#98a58f}
+    .card h3{font-size:16px;font-weight:500;margin:0 0 5px}
+    .card p{font-size:11px;letter-spacing:.5px;color:var(--muted);margin:0}
+    footer{display:flex;justify-content:space-between;gap:20px;align-items:center;border-top:1px solid var(--line);padding:23px 0 30px;font-size:11px;color:#899187;letter-spacing:.4px}
+    footer span:last-child{font-family:Georgia,serif;font-style:italic}
+    @media(min-width:1400px){main{padding-top:110px}}
+    @media(max-width:720px){.page{padding:0 25px}header{height:85px}main{padding:45px 0}.hero{grid-template-columns:1fr;gap:38px}.portrait{grid-row:1;width:210px;justify-self:center}.eyebrow{margin-bottom:20px}h1{font-size:43px}.english{font-size:25px;margin-bottom:24px}.interests{margin-top:45px}.cards{grid-template-columns:1fr;gap:12px}.card{padding:20px 22px}footer{font-size:10px}}
+  </style>
 </head>
 <body>
-    <h1>你好，世界！</h1>
-    <p>欢迎来到Youting Chen的个人网站。这里是为overview使用 GitHub Pages 搭建的。</p>
+  <div class="page">
+    <header>
+      <a class="wordmark" href="./" aria-label="Pomelo 首页">pomelo<span>.</span></a>
+      <a class="github" href="https://github.com/pomel0oo" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.52-2.5-.29-5.13-1.25-5.13-5.54 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.62 1.54.23 2.68.12 2.96.72.78 1.15 1.78 1.15 3.01 0 4.3-2.63 5.24-5.14 5.52.4.35.76 1.03.76 2.08v3.11c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="name">
+        <div>
+          <p class="eyebrow"><span class="dot" aria-hidden="true"></span>A little about me</p>
+          <h1 id="name">Pomelo<span style="color:#c89a52">.</span></h1>
+          <p class="english" lang="en">Nice to meet you.</p>
+          <div class="bio"><span>西安电子科技大学</span><span class="divider" aria-hidden="true"></span><span>2007 年生</span></div>
+          <p class="handle">@pomel0oo</p>
+        </div>
+        <div class="portrait">
+          <img src="assets/avatar.jpg" width="1000" height="1000" alt="Pomelo 的动漫头像">
+          <span class="portrait-label">hello, this is pomelo.</span>
+        </div>
+      </section>
+      <section class="interests" aria-labelledby="interests-title">
+        <h2 class="section-title" id="interests-title">研究兴趣 / RESEARCH INTERESTS</h2>
+        <div class="cards">
+          <div class="card"><span class="number" aria-hidden="true">01</span><div><h3>计算机视觉</h3><p lang="en">Computer Vision</p></div></div>
+          <div class="card"><span class="number" aria-hidden="true">02</span><div><h3>多模态大模型</h3><p lang="en">Multimodal Large Language Models</p></div></div>
+        </div>
+      </section>
+    </main>
+    <footer><span>© Pomelo</span><span>Stay curious.</span></footer>
+  </div>
 </body>
 </html>
